@@ -1,0 +1,10 @@
+{
+  "display_name": "随手改 · QuickEdit",
+  "loading_order": 110,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "author": "L201209",
+  "version": "1.0.0",
+  "homePage": "https://github.com/L201209/illytavern-quickedit"
+}
